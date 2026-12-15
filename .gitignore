@@ -1,0 +1,26 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Reports
+reports/
+*.html
+
+# Screenshots and traces
+screenshots/
+test-results/
+playwright-report/
+
+# IDE settings
+.vscode/
+
+# Environment variables
+.env
